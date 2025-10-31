@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Redirigiendo…</title>
+  <script>
+    (function(){
+      const wa = "whatsapp://chat?code=Cz8wYvYq5XiDqq5M02ZkLY";
+      // Intentamos redirigir con replace para no quedar en el historial
+      try {
+        location.replace(wa);
+      } catch (e) {
+        // Fallback sencillo si el esquema whatsapp:// falla
+        location.href = wa;
+      }
+    })();
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0;url=https://api.whatsapp.com/send?text=Hola">
+  </noscript>
+  <style>html,body{height:100%;margin:0;background:#fff}</style>
+</head>
+<body></body>
+</html>
